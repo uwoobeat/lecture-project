@@ -48,8 +48,8 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 ### Repository and deployment
 
-- The public GitHub repository is `https://github.com/uwoobeat/lecture-project-r3`, with `main` as the production branch.
-- Vercel Production is served at `https://lecture-project-r3.vercel.app`. Pushing to `main` triggers the connected production deployment.
+- The public GitHub repository is `https://github.com/uwoobeat/lecture-project`, with `main` as the production branch.
+- The Vercel project is `lecture-project`. Its canonical Production address is `https://board.uwoobeat.com`, and the earlier `https://lecture-project-r3.vercel.app` stays attached to the same Production deployment. Pushing to `main` triggers the connected production deployment.
 - Do not push to `main` or deploy to Production unless the user explicitly asks to publish the current changes. For a requested release, inspect the diff first, keep local env files out, wait for Vercel to reach Ready, then verify the live routes and the requested signed-in data flow.
 
 ### Last verified state
